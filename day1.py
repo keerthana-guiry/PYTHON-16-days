@@ -1,19 +1,19 @@
 #variables
-i=3
-d=4.5
-s="hello"
-b=True
+i=3 #int
+d=4.5 #decimal
+s="hello" #string
+b=True #boolean
 
 #input
 age=int(input("Age:"))
 print(age+1)
 
 #operators
-print(7/2)
-print(7//2)
-print(7%2)
-print(2**5)
-print(7>2 and 7%2==0)
+print(7/2) #divide
+print(7//2) #float
+print(7%2) #reminder
+print(2**5) #exponent
+print(7>2 and 7%2==0) #False
 
 # write a program that reads an item price and quantity, adds 18% tax and prints the total to two decimals. Send me your code and Ill review it.*/
 
