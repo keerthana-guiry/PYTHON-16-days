@@ -1,0 +1,8 @@
+name=input("Enter Name:")
+role=input("Enter Role:")
+git_username=input("Enter Git username:")
+print("="*20)
+print("Name:",name)
+print("Role:",role)
+print("Git Username:",git_username)
+print("="*20)
